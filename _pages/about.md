@@ -40,9 +40,9 @@ In the past, I have worked as a research scientist at the [Philps Research](http
 <col width="150px">
 <col width="750px">
 
-  <tr><td><b> Nov 2026: Competitive Not Discussed #2 :/ </a></td></tr>
+  <tr><td><b> Nov 2026: Competitive Not Discussed #2 :/ </td></tr>
 
-  <tr><td><b> Nov 2026: Competitive Not Discussed :/ </a></td></tr>
+  <tr><td><b> Nov 2026: Competitive Not Discussed :/ </td></tr>
 
   <tr><td><b> Aug 2026: Our work on SC Ketamine therapy was featured in VA's National Center for PTSD bi-annual newsletter <a href="https://www.ptsd.va.gov/publications/ctu_docs/ctu_v20n4.pdf"> Link </a></td></tr>
 
