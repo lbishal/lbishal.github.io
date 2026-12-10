@@ -40,11 +40,11 @@ In the past, I have worked as a research scientist at the [Philps Research](http
 <col width="150px">
 <col width="750px">
 
-  <tr><td><b> Nov 2026: Competitive Not Discussed #2 :/ </td></tr>
+  <tr><td><b> Nov 2026: </b> Competitive Not Discussed #2 :/ </td></tr>
 
-  <tr><td><b> Nov 2026: Competitive Not Discussed :/ </td></tr>
+  <tr><td><b> Nov 2026: </b> Competitive Not Discussed :/ </td></tr>
 
-  <tr><td><b> Aug 2026: Our work on SC Ketamine therapy was featured in VA's National Center for PTSD bi-annual newsletter <a href="https://www.ptsd.va.gov/publications/ctu_docs/ctu_v20n4.pdf"> Link </a></td></tr>
+  <tr><td><b> Aug 2026: </b> Our work on SC Ketamine therapy was featured in VA's National Center for PTSD bi-annual newsletter <a href="https://www.ptsd.va.gov/publications/ctu_docs/ctu_v20n4.pdf"> Link </a></td></tr>
 
   <tr><td><b> June 2026: </b> </td><td>  Our paper evaluating the real-world efficacy of SC Ketamine Therapy across multiple mental health illnesses is accepted for publication at JMIR <a href="https://doi.org/10.2196/92647">Paper</a> </td></tr>
 
