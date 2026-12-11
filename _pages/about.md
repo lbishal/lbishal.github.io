@@ -47,7 +47,7 @@ In the past, I have worked as a research scientist at the [Philps Research](http
   <tr><td><b> Sep 2026: </b> </td><td> Our editorial on machine learning algorithms for schizophrenia detection and prognosis is now published
     <a href="https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1966648/full"> Editorial </a> </td></tr>
 
-  <tr><td><b> Aug 2026: </b> </td><td> Our work on SC Ketamine therapy was featured in VA's National Center for PTSD bi-annual newsletter <a href="https://www.ptsd.va.gov/publications/ctu_docs/ctu_v20n4.pdf"> Paper </a></td></tr>
+  <tr><td><b> Aug 2026: </b> </td><td> Our work on SC Ketamine therapy was featured in VA's National Center for PTSD bi-annual newsletter <a href="https://www.ptsd.va.gov/publications/ctu_docs/ctu_v20n4.pdf"> Newsletter </a></td></tr>
 
   <tr><td><b> June 2026: </b> </td><td>  Our paper evaluating the real-world efficacy of SC Ketamine Therapy across multiple mental health illnesses is accepted for publication at JMIR <a href="https://doi.org/10.2196/92647">Paper</a> </td></tr>
 
